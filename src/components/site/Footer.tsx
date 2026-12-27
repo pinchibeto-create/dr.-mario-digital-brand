@@ -1,5 +1,6 @@
 import { img, social, wa, PHONE_NUMBER, PHONE_NUMBER_FORMATTED, OFFICE_ADDRESS, OFFICE_MAP_URL } from "@/lib/site";
 import { WhatsAppIcon, PhoneIcon } from "./ui-bits";
+import { AnalyticsPreferences } from "./AnalyticsPreferences";
 
 const footerNav = [
   { label: "Inicio", href: "#inicio" },
@@ -103,6 +104,7 @@ export function Footer() {
 
         <div className="mt-6 flex flex-col gap-2 text-xs text-stone/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Dr. Mario de la Peña. Todos los derechos reservados.</p>
+          <AnalyticsPreferences />
           <p className="text-stone/40">Sitio creado por Mi Vitrina Digital</p>
         </div>
       </div>
