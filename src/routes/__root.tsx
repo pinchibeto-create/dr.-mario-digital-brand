@@ -10,6 +10,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { OFFICE_CITY, OFFICE_LOCALITY } from "../lib/site";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 
 function NotFoundComponent() {
@@ -77,11 +78,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Dr. Mario de la Peña | Urólogo y Endourólogo en Zapopan" },
+      { title: `Dr. Mario de la Peña | Urólogo y Endourólogo en ${OFFICE_CITY}` },
       {
         name: "description",
         content:
-          "Dr. Mario de la Peña, cirujano urólogo con alta especialidad en Endourología en Zapopan, Jalisco. Atención de piedras en los riñones, próstata, salud urológica masculina y cirugía urológica.",
+          `Dr. Mario de la Peña, cirujano urólogo con alta especialidad en Endourología en ${OFFICE_LOCALITY}. Atención de piedras en los riñones, próstata, salud urológica masculina y cirugía urológica.`,
       },
       { name: "author", content: "Dr. Mario de la Peña" },
       { property: "og:type", content: "website" },

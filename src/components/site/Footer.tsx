@@ -1,4 +1,4 @@
-import { img, social, wa, PHONE_NUMBER, PHONE_NUMBER_FORMATTED } from "@/lib/site";
+import { img, social, wa, PHONE_NUMBER, PHONE_NUMBER_FORMATTED, OFFICE_ADDRESS, OFFICE_MAP_URL } from "@/lib/site";
 import { WhatsAppIcon, PhoneIcon } from "./ui-bits";
 
 const footerNav = [
@@ -90,7 +90,9 @@ export function Footer() {
               </li>
             </ul>
             <p className="mt-6 text-[0.72rem] font-medium uppercase tracking-[0.2em] text-stone/80">
-              Zapopan, Jalisco
+              <a href={OFFICE_MAP_URL} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-champagne">
+                {OFFICE_ADDRESS}
+              </a>
             </p>
           </div>
         </div>

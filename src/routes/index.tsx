@@ -7,10 +7,11 @@ import { Endourology, Gallery } from "@/components/site/Endourology";
 import { Process, Office } from "@/components/site/Process";
 import { Testimonials, Faq, Contact } from "@/components/site/FaqContact";
 import { Footer, WhatsAppFloat } from "@/components/site/Footer";
+import { OFFICE_CITY, OFFICE_STATE, OFFICE_LOCALITY, OFFICE_STREET, OFFICE_POSTAL_CODE, PHONE_NUMBER } from "@/lib/site";
 
-const TITLE = "Dr. Mario de la Peña | Urólogo y Endourólogo en Zapopan";
+const TITLE = `Dr. Mario de la Peña | Urólogo y Endourólogo en ${OFFICE_CITY}`;
 const DESCRIPTION =
-  "Dr. Mario de la Peña, cirujano urólogo con alta especialidad en Endourología en Zapopan, Jalisco. Atención de piedras en los riñones, próstata, salud urológica masculina y cirugía urológica.";
+  `Dr. Mario de la Peña, cirujano urólogo con alta especialidad en Endourología en ${OFFICE_LOCALITY}. Atención de piedras en los riñones, próstata, salud urológica masculina y cirugía urológica.`;
 
 export const Route = createFileRoute("/")({
   component: Index,
@@ -36,14 +37,17 @@ export const Route = createFileRoute("/")({
           name: "Dr. Mario de la Peña",
           medicalSpecialty: "Urology",
           description:
-            "Cirujano urólogo con alta especialidad en Endourología en Zapopan, Jalisco.",
+            `Cirujano urólogo con alta especialidad en Endourología en ${OFFICE_LOCALITY}.`,
+          telephone: `+52${PHONE_NUMBER}`,
           address: {
             "@type": "PostalAddress",
-            addressLocality: "Zapopan",
-            addressRegion: "Jalisco",
+            streetAddress: OFFICE_STREET,
+            postalCode: OFFICE_POSTAL_CODE,
+            addressLocality: OFFICE_CITY,
+            addressRegion: OFFICE_STATE,
             addressCountry: "MX",
           },
-          areaServed: "Zapopan, Jalisco",
+          areaServed: OFFICE_LOCALITY,
           sameAs: [
             "https://www.instagram.com/dr.mariodelapena/",
             "https://www.facebook.com/dr.mariodelapenia/",

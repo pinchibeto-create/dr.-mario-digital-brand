@@ -1,4 +1,4 @@
-import { img, wa, PHONE_NUMBER, PHONE_NUMBER_FORMATTED } from "@/lib/site";
+import { img, wa, PHONE_NUMBER, PHONE_NUMBER_FORMATTED, OFFICE_CITY, OFFICE_LOCALITY } from "@/lib/site";
 import { CtaOutline, CtaPrimary, WhatsAppIcon, PhoneIcon } from "./ui-bits";
 import { Reveal } from "./Reveal";
 
@@ -25,7 +25,7 @@ export function Hero() {
                 preciso, tratamientos actuales y técnicas de mínima invasión.
               </p>
               <p className="mt-5 text-[0.72rem] font-medium uppercase tracking-[0.2em] text-primary">
-                Zapopan, Jalisco
+                {OFFICE_LOCALITY}
               </p>
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
                 <CtaPrimary href={wa()} ariaLabel="Agendar cita por WhatsApp">
@@ -77,7 +77,7 @@ export function Hero() {
 const authority = [
   "Cirujano Urólogo",
   "Alta especialidad en Endourología",
-  "Atención en Zapopan",
+  `Atención en ${OFFICE_CITY}`,
   "Cirugía de mínima invasión",
 ];
 

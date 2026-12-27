@@ -20,9 +20,17 @@ export const img = {
  * Vacío = el enlace abre WhatsApp con el mensaje listo y el paciente elige el contacto.
  * Colocar aquí el número con lada internacional (ej. "5213312345678") cuando esté confirmado.
  */
-export const WHATSAPP_NUMBER = "523333918900";
-export const PHONE_NUMBER = "3333918900";
-export const PHONE_NUMBER_FORMATTED = "33 3391 8900";
+export const PHONE_NUMBER = "6677460228";
+export const WHATSAPP_NUMBER = `52${PHONE_NUMBER}`;
+export const PHONE_NUMBER_FORMATTED = "667 746 0228";
+
+export const OFFICE_CITY = "Culiacán";
+export const OFFICE_STATE = "Sinaloa";
+export const OFFICE_LOCALITY = `${OFFICE_CITY}, ${OFFICE_STATE}`;
+export const OFFICE_STREET = "Blvd. Pedro Anaya 2169, colonia Burócrata";
+export const OFFICE_POSTAL_CODE = "80030";
+export const OFFICE_ADDRESS = `${OFFICE_STREET}, C.P. ${OFFICE_POSTAL_CODE}, ${OFFICE_LOCALITY}`;
+export const OFFICE_MAP_URL = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${OFFICE_ADDRESS}, México`)}`;
 
 export const waMessages = {
   general:

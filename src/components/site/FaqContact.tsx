@@ -4,7 +4,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { social, wa, PHONE_NUMBER, PHONE_NUMBER_FORMATTED } from "@/lib/site";
+import { social, wa, PHONE_NUMBER, PHONE_NUMBER_FORMATTED, OFFICE_ADDRESS, OFFICE_MAP_URL } from "@/lib/site";
 import { CtaPrimary, Eyebrow, WhatsAppIcon, PhoneIcon } from "./ui-bits";
 import { Reveal } from "./Reveal";
 
@@ -175,7 +175,9 @@ export function Contact() {
             </a>
           </div>
           <p className="mt-10 border-t border-white/10 pt-6 text-[0.72rem] font-medium uppercase tracking-[0.2em] text-stone">
-            Zapopan, Jalisco
+            <a href={OFFICE_MAP_URL} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-champagne">
+              {OFFICE_ADDRESS} · Ver en Google Maps
+            </a>
           </p>
         </Reveal>
       </div>

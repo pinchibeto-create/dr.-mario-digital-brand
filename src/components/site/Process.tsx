@@ -1,4 +1,4 @@
-import { img } from "@/lib/site";
+import { img, OFFICE_ADDRESS, OFFICE_MAP_URL } from "@/lib/site";
 import { Eyebrow } from "./ui-bits";
 import { Reveal } from "./Reveal";
 
@@ -75,7 +75,9 @@ export function Office() {
             diagnósticas o terapéuticas adecuadas para cada caso.
           </p>
           <p className="mt-8 border-t border-border pt-6 text-[0.72rem] font-medium uppercase tracking-[0.2em] text-primary">
-            Zapopan, Jalisco
+            <a href={OFFICE_MAP_URL} target="_blank" rel="noopener noreferrer" className="transition-colors hover:text-champagne">
+              {OFFICE_ADDRESS}
+            </a>
           </p>
         </Reveal>
       </div>
