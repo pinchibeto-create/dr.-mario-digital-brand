@@ -78,11 +78,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: `Dr. Mario de la Peña | Urólogo y Endourólogo en ${OFFICE_CITY}` },
+      { title: `Urólogo en ${OFFICE_CITY} | Dr. Mario de la Peña – Endourología` },
       {
         name: "description",
         content:
-          `Dr. Mario de la Peña, cirujano urólogo con alta especialidad en Endourología en ${OFFICE_LOCALITY}. Atención de piedras en los riñones, próstata, salud urológica masculina y cirugía urológica.`,
+          `Consulta de urología en ${OFFICE_LOCALITY}. Atención de cálculos renales, próstata y cirugía de mínima invasión con el Dr. Mario de la Peña. Agenda tu cita.`,
       },
       { name: "author", content: "Dr. Mario de la Peña" },
       { property: "og:type", content: "website" },
@@ -113,7 +113,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="es-MX">
       <head>
         <HeadContent />
       </head>
