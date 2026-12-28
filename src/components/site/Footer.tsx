@@ -10,7 +10,7 @@ const footerNav = [
   { label: "Contacto", href: "#contacto" },
 ];
 
-export function Footer() {
+export function Footer({ homeNavigation = false, enableMeasurement = true }: { homeNavigation?: boolean; enableMeasurement?: boolean }) {
   return (
     <footer className="border-t border-white/10 bg-navy pb-10 pt-16 text-white">
       <div className="mx-auto max-w-[1440px] px-5 md:px-10">
@@ -56,7 +56,7 @@ export function Footer() {
               {footerNav.map((l) => (
                 <li key={l.href}>
                   <a
-                    href={l.href}
+                    href={homeNavigation ? "/" + l.href : l.href}
                     className="text-sm text-stone transition-colors duration-300 hover:text-champagne"
                   >
                     {l.label}
@@ -104,7 +104,7 @@ export function Footer() {
 
         <div className="mt-6 flex flex-col gap-2 text-xs text-stone/60 sm:flex-row sm:items-center sm:justify-between">
           <p>© 2026 Dr. Mario de la Peña. Todos los derechos reservados.</p>
-          <AnalyticsPreferences />
+          {enableMeasurement && <AnalyticsPreferences />}
           <p className="text-stone/40">Sitio creado por Mi Vitrina Digital</p>
         </div>
       </div>
