@@ -15,6 +15,20 @@ type Service = {
   highlight?: string;
 };
 
+const detailLinks: Record<string, string> = {
+  "Próstata": "/prostata",
+  "Riñón y vías urinarias": "/calculos-renales",
+  "Cirugía urológica": "/cirugia-urologica",
+  "Piedras en los riñones": "/calculos-renales",
+  "Vasectomía": "/vasectomia",
+  "Circuncisión": "/circuncision",
+};
+
+function DetailLink({ text }: { text: string }) {
+  const href = detailLinks[text];
+  return href ? <a href={href} className="hover:underline underline-offset-4">{text}</a> : <>{text}</>;
+}
+
 const services: Service[] = [
   {
     id: "prostata",
@@ -125,7 +139,7 @@ export function Services() {
                 <span className="font-display text-3xl leading-none text-champagne">{s.n}</span>
               </div>
 
-              <h3 className="mt-7 text-lg font-semibold text-primary md:text-xl">{s.title}</h3>
+              <h3 className="mt-7 text-lg font-semibold text-primary md:text-xl"><DetailLink text={s.title} /></h3>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{s.intro}</p>
 
               <ul className="mt-6 space-y-2 border-t border-border pt-5">
@@ -139,7 +153,7 @@ export function Services() {
                     }`}
                   >
                     <span aria-hidden="true" className="mt-2 h-px w-3 shrink-0 bg-champagne" />
-                    {item}
+                    <DetailLink text={item} />
                   </li>
                 ))}
               </ul>
