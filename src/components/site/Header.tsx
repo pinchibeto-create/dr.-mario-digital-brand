@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { img, navLinks, wa } from "@/lib/site";
 import { WhatsAppIcon } from "./ui-bits";
 
-export function Header() {
+export function Header({ homeNavigation = false }: { homeNavigation?: boolean }) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
 
@@ -29,7 +29,7 @@ export function Header() {
       }`}
     >
       <div className="mx-auto grid max-w-[1440px] grid-cols-[minmax(0,1fr)_auto] items-center gap-4 px-5 py-3 md:px-10 lg:py-4">
-        <a href="#inicio" className="flex min-w-0 items-center" aria-label="Dr. Mario de la Peña — inicio">
+        <a href={homeNavigation ? "/#inicio" : "#inicio"} className="flex min-w-0 items-center" aria-label="Dr. Mario de la Peña — inicio">
           <img
             src={img.logo}
             alt="Logotipo del Dr. Mario de la Peña, cirujano urólogo"
@@ -43,7 +43,7 @@ export function Header() {
           {navLinks.map((l) => (
             <a
               key={l.href}
-              href={l.href}
+              href={homeNavigation ? "/" + l.href : l.href}
               className="text-[0.72rem] font-medium uppercase tracking-[0.14em] text-muted-foreground transition-colors duration-300 hover:text-primary"
             >
               {l.label}
@@ -103,7 +103,7 @@ export function Header() {
             {navLinks.map((l) => (
               <li key={l.href} className="border-b border-border/60 last:border-0">
                 <a
-                  href={l.href}
+                  href={homeNavigation ? "/" + l.href : l.href}
                   onClick={() => setOpen(false)}
                   className="flex min-h-12 items-center text-sm font-medium uppercase tracking-[0.14em] text-primary"
                 >
