@@ -18,7 +18,7 @@ export function Endourology() {
           <Reveal>
             <Eyebrow tone="light">Alta especialidad</Eyebrow>
             <h2 className="mt-6 text-[clamp(3.25rem,11vw,8rem)] leading-[0.88] text-white">
-              Endourología
+              <a href="/endourologia" className="hover:underline underline-offset-4">Endourología</a>
             </h2>
             <p className="mt-6 max-w-md text-base font-medium text-stone">
               Tecnología y precisión para procedimientos de mínima invasión.
